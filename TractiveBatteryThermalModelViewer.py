@@ -52,6 +52,9 @@ def plot_temperature(solution) -> None:
     plt.show()
 
 def parse_args() -> argparse.Namespace:
+    """
+    This function enables users to run the program from command prompt given path parquet. Rest of the parameters are optional.
+    """
     parser = argparse.ArgumentParser(
         description="View tractive battery thermal model as a function of current draw."
     )
